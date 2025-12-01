@@ -1,0 +1,2 @@
+10.0.0.1 - john [01/Dec/2025:14:10:10 +0000] "GET /index.html HTTP/1.1" 404 256 "-" "Mozilla/5.0"
+192.168.1.2 - jane [01/Dec/2025:14:15:20 +0000] "DELETE /resource HTTP/1.1" 403 128 "https://ref.com" "curl/7.68.0"

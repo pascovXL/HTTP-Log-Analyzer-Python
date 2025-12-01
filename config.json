@@ -1,0 +1,18 @@
+{
+  "formats": {
+    "clf": {
+      "pattern": "^(\\S+) \\S+ \\S+ \\[([^\\]]+)\\] \\\"(\\S+) (\\S+) [^\\\"]+\\\" (\\d{3}) (\\d+|-)",
+      "fields": ["ip", "time", "method", "url", "status", "size"]
+    },
+    "combined": {
+      "pattern": "^(\\S+) \\S+ \\S+ \\[([^\\]]+)\\] \\\"(\\S+) (\\S+) [^\\\"]+\\\" (\\d{3}) (\\d+|-) \\\"([^\\\"]*)\\\" \\\"([^\\\"]*)\\\"",
+      "fields": ["ip", "time", "method", "url", "status", "size", "referer", "user_agent"]
+    }
+  },
+  "tasks": [
+    {"name": "top_ips", "n": 3},
+    {"name": "top_urls", "n": 2},
+    {"name": "status_distribution"},
+    {"name": "time_stats", "interval": "hour", "time_format": "%d/%b/%Y:%H:%M:%S %z"}
+  ]
+}

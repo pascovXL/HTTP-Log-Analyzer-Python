@@ -1,0 +1,5 @@
+127.0.0.1 - - [01/Dec/2025:14:00:00 +0000] "GET /nginx HTTP/1.1" 200 512 "-" "curl/7.68.0"
+203.0.113.5 - - [01/Dec/2025:14:05:01 +0000] "POST /api/test HTTP/1.1" 201 1024 "https://example.com/" "Mozilla/5.0"
+127.0.0.1 - - [01/Dec/2025:14:10:00 +0000] "GET /index.html HTTP/1.1" 200 2048 "-" "Chrome"
+192.168.1.1 - - [01/Dec/2025:14:15:00 +0000] "GET /api/data HTTP/1.1" 200 512 "https://google.com" "Firefox"
+127.0.0.1 - - [01/Dec/2025:14:20:00 +0000] "POST /login HTTP/1.1" 401 128 "-" "Safari"
